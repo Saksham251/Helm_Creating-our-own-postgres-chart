@@ -1,0 +1,8 @@
+name: my-postgres
+postgresUser: user
+postgresPassword: password
+postgresDatabase: mydb
+namespace: my-postgres
+image:
+  repository: postgres
+  tag: "15"
